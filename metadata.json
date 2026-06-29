@@ -1,0 +1,6 @@
+{
+  "name": "Instagram 1:1 Post Creator",
+  "description": "Transforma y genera imágenes en formato cuadrado 1:1 para Instagram con estilos personalizables y efectos de círculos brillantes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
